@@ -1,4 +1,3 @@
-  GNU nano 5.6.1                                                          fastqc.sbatch
 #!/bin/bash
 #SBATCH --job-name=fastqc
 #SBATCH --nodelist=bioinfo5         # Change this to your actual number!
